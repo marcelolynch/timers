@@ -1,0 +1,11 @@
+name = "Timers"
+version = "0.1.0"
+defaultTargets = ["Timers"]
+
+[[lean_lib]]
+name = "Timers"
+root = "Timers"
+
+[[lean_exe]]
+name = "examples"
+root = "Example"
